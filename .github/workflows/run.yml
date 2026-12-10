@@ -2,7 +2,7 @@ name: Euronext API Scraper
 
 on:
   schedule:
-    - cron: "23 19 * * *"   # klo 17 Suomessa (kesäaika)
+    - cron: "50 06 * * *"   # klo 17 Suomessa (kesäaika)
   workflow_dispatch:
 
 permissions:
